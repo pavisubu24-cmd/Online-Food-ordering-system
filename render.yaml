@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: foodie-online-ordering
+    runtime: docker
+    plan: free
+    healthCheckPath: /
